@@ -1,0 +1,16 @@
+{
+  "tasks": 48,
+  "draws_per_task": 4,
+  "totals": {
+    "parent": {
+      "functional": 7,
+      "strict": 6,
+      "val_score": 0.03515625
+    },
+    "c09": {
+      "functional": 1,
+      "strict": 1,
+      "val_score": 0.005208333333333333
+    }
+  }
+}
